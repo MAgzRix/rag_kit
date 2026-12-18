@@ -1,0 +1,6 @@
+fastembed>=0.9.1,<1.0
+notion-client>=3.1.0,<4.0
+python-telegram-bot>=22.8,<23.0
+numpy>=1.26,<3.0
+python-dotenv>=1.0,<2.0
+rank-bm25>=0.2.2,<1.0
